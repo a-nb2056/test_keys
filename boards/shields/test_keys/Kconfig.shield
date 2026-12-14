@@ -1,0 +1,5 @@
+config SHIELD_TEST_KEYS_LEFT
+    def_bool $(shields_list_contains,test_keys_left)
+
+config SHIELD_TEST_KEYS_RIGHT
+    def_bool $(shields_list_contains,test_keys_right)
